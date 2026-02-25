@@ -30,6 +30,12 @@
 
 ---
 
+## 📸 Preview
+
+![LuxeCart Preview](./assets/readme.png)
+
+---
+
 ## ✨ What Makes This Different?
 
 This isn't a basic tutorial CRUD app. This is a **real-world, production-grade** e-commerce platform built with modern engineering standards:
