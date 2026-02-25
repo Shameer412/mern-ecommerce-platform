@@ -32,7 +32,7 @@
 
 ## 📸 Preview
 
-![LuxeCart Preview](./assets/readme.png)
+![LuxeCart Preview](./src/assets/readme.png)
 
 ---
 
