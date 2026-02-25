@@ -36,6 +36,43 @@
 
 ---
 
+## 🧑‍💼 Admin Dashboard
+
+A fully-featured, data-rich admin panel built for complete store management — from live revenue tracking to order fulfillment.
+
+![Admin Dashboard](./src/assets/dashboard.png)
+
+### 📊 Dashboard Overview
+
+The main dashboard provides a **real-time birds-eye view** of the entire store at a glance:
+
+| Widget | Description |
+|---|---|
+| 💰 **Total Revenue** | Live revenue KPI card with percentage change indicator |
+| 🛍️ **Total Orders** | Order count with trend arrow (up/down) |
+| 👥 **Active Customers** | Registered customer count with growth rate |
+| 📦 **Products Sold** | Units sold with positive/negative change badge |
+| 📈 **Revenue Analytics Chart** | Area chart showing revenue trends over time (7 days / 30 days / yearly) |
+| 🍩 **Top Categories Pie Chart** | Donut chart breaking down sales by product category with legend |
+| 🧾 **Recent Orders Table** | Last 5 orders showing Order ID, Customer, Date, Amount, Status badge & Edit action |
+
+### 🎛️ Admin Panel Pages
+
+| Page | Route | Features |
+|---|---|---|
+| **Dashboard** | `/admin` | KPI cards, Revenue chart, Category pie, Recent orders |
+| **Products** | `/admin/products` | List, search, delete products |
+| **Add/Edit Product** | `/admin/products/new` | Full product form with image upload, variants (size/color), pricing, flags |
+| **Orders** | `/admin/orders` | View all orders, update payment & delivery status |
+| **Customers** | `/admin/customers` | All registered users list |
+| **Analytics** | `/admin/analytics` | Advanced sales analytics & charts |
+| **Marketing** | `/admin/marketing` | Campaigns & promotions management |
+
+### 🔒 Access Control
+Admin panel is fully protected — only users with `isAdmin: true` in the database can access it. All admin API routes are guarded by the `admin` middleware on the backend.
+
+---
+
 ## ✨ What Makes This Different?
 
 This isn't a basic tutorial CRUD app. This is a **real-world, production-grade** e-commerce platform built with modern engineering standards:
